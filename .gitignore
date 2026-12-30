@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+desktop.ini
+
+# Photos of real people from a research data set: made by make_samples.py, never published
+data/
+samples/

@@ -1,0 +1,189 @@
+{
+ "photos": 3443,
+ "pairs": 2200,
+ "embed_ms": 156.4,
+ "yunet": {
+  "detection_rate": 1.0,
+  "other_detections": 834,
+  "detect_ms": 12.4,
+  "accuracy_10_fold": 0.9977272727272728,
+  "thresholds_chosen": [
+   0.29,
+   0.315
+  ],
+  "at": {
+   "0.20": {
+    "accuracy": 0.9954545454545455,
+    "false_accepts": 7,
+    "false_rejects": 3
+   },
+   "0.25": {
+    "accuracy": 0.9977272727272727,
+    "false_accepts": 1,
+    "false_rejects": 4
+   },
+   "0.30": {
+    "accuracy": 0.9977272727272727,
+    "false_accepts": 0,
+    "false_rejects": 5
+   },
+   "0.35": {
+    "accuracy": 0.9972727272727273,
+    "false_accepts": 0,
+    "false_rejects": 6
+   },
+   "0.40": {
+    "accuracy": 0.9945454545454545,
+    "false_accepts": 0,
+    "false_rejects": 12
+   }
+  },
+  "pairs_of_each_kind": 1100,
+  "same_mean": 0.6819821719876067,
+  "different_mean": 0.005435734964822503,
+  "different_max": 0.27938559651374817
+ },
+ "haar": {
+  "detection_rate": 0.9808306709265175,
+  "other_detections": 276,
+  "detect_ms": 17.9,
+  "accuracy_10_fold": 0.9804545454545455,
+  "thresholds_chosen": [
+   0.285,
+   0.305
+  ],
+  "at": {
+   "0.20": {
+    "accuracy": 0.9772727272727273,
+    "false_accepts": 8,
+    "false_rejects": 42
+   },
+   "0.25": {
+    "accuracy": 0.9790909090909091,
+    "false_accepts": 3,
+    "false_rejects": 43
+   },
+   "0.30": {
+    "accuracy": 0.9804545454545455,
+    "false_accepts": 0,
+    "false_rejects": 43
+   },
+   "0.35": {
+    "accuracy": 0.9786363636363636,
+    "false_accepts": 0,
+    "false_rejects": 47
+   },
+   "0.40": {
+    "accuracy": 0.975909090909091,
+    "false_accepts": 0,
+    "false_rejects": 53
+   }
+  },
+  "pairs_of_each_kind": 1100,
+  "same_mean": 0.679911365446395,
+  "different_mean": 0.006195184605567227,
+  "different_max": 0.2788299024105072
+ },
+ "naming": {
+  "people": 127,
+  "photos": 508,
+  "set_aside": [
+   "Recep_Tayyip_Erdogan_0004.jpg"
+  ],
+  "tested": 508,
+  "strangers_tested": 508,
+  "at": [
+   {
+    "threshold": 0.1,
+    "right": 507,
+    "wrong": 1,
+    "unknown": 0,
+    "strangers": 508
+   },
+   {
+    "threshold": 0.15,
+    "right": 507,
+    "wrong": 1,
+    "unknown": 0,
+    "strangers": 508
+   },
+   {
+    "threshold": 0.2,
+    "right": 507,
+    "wrong": 1,
+    "unknown": 0,
+    "strangers": 467
+   },
+   {
+    "threshold": 0.25,
+    "right": 507,
+    "wrong": 1,
+    "unknown": 0,
+    "strangers": 218
+   },
+   {
+    "threshold": 0.3,
+    "right": 506,
+    "wrong": 0,
+    "unknown": 2,
+    "strangers": 56
+   },
+   {
+    "threshold": 0.35,
+    "right": 506,
+    "wrong": 0,
+    "unknown": 2,
+    "strangers": 11
+   },
+   {
+    "threshold": 0.4,
+    "right": 506,
+    "wrong": 0,
+    "unknown": 2,
+    "strangers": 6
+   },
+   {
+    "threshold": 0.45,
+    "right": 505,
+    "wrong": 0,
+    "unknown": 3,
+    "strangers": 0
+   },
+   {
+    "threshold": 0.5,
+    "right": 502,
+    "wrong": 0,
+    "unknown": 6,
+    "strangers": 0
+   },
+   {
+    "threshold": 0.55,
+    "right": 497,
+    "wrong": 0,
+    "unknown": 11,
+    "strangers": 0
+   },
+   {
+    "threshold": 0.6,
+    "right": 486,
+    "wrong": 0,
+    "unknown": 22,
+    "strangers": 0
+   },
+   {
+    "threshold": 0.65,
+    "right": 434,
+    "wrong": 0,
+    "unknown": 74,
+    "strangers": 0
+   },
+   {
+    "threshold": 0.7,
+    "right": 338,
+    "wrong": 0,
+    "unknown": 170,
+    "strangers": 0
+   }
+  ]
+ }
+}
